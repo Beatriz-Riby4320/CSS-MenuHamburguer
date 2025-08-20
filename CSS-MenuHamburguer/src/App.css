@@ -1,0 +1,115 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
+
+/* Estilo base do menu */
+.menu {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background-color: #2c6fd3;
+  color: white;
+  display: flex;
+  align-items: center;
+  padding: 0.5rem 1rem;
+  z-index: 1000;/*imagem sempre vai ficar ao fundo*/
+}
+
+/* Estilo do botão hambúrguer */
+.menu-hamburguer {
+  display: none; /* Oculta por padrão, pode ser ativado em telas pequenas */
+  flex-direction: column;
+  cursor: pointer;
+  margin-right: 1rem;
+}
+
+.menu-hamburguer img {
+  width: 30px; /* ajuste conforme necessário */
+  height: auto;
+}
+
+.menu-hamburguer span {
+  height: 3px;
+  width: 25px;
+  background-color: white;
+  margin: 4px 0;
+  display: block;
+}
+
+/* Estilo da lista de navegação */
+.menu ul {
+  list-style: none;/*tira os marcadores da lista*/
+  display: flex;
+  gap: 2rem;
+  margin: 0;
+  padding: 0;
+}
+
+/* Estilo quando o menu está aberto (opcional para mobile) */
+.menu.menu-aberto ul {
+  display: flex;
+}
+
+/* Responsivo: mostra botão hambúrguer em telas pequenas */
+@media (max-width: 600px) {
+  .menu-hamburguer {
+    display: flex; /* Exibe o botão apenas em telas pequenas */
+  }
+
+  .menu ul {
+    display: none;
+    flex-direction: column;
+    background-color: #444;
+    position: absolute;
+    top: 3rem;
+    left: 0;
+    width: 100%;
+    align-items: flex-start;
+  }
+
+  .menu ul li {
+    width: 100%;
+    padding: 0.5rem 1rem;
+    text-align: left;
+    cursor: pointer;
+  }
+
+  .menu.menu-aberto ul {
+    display: flex;
+  }
+}
